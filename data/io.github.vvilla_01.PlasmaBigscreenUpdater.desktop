@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=System Updates
+Comment=Check for and install Fedora system updates with your remote
+Exec=plasma-bigscreen-updater
+Icon=system-software-update
+Terminal=false
+Categories=Settings;PackageManager;
+Keywords=Fedora;Updates;Software;Bigscreen;

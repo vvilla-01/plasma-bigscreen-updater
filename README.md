@@ -17,7 +17,7 @@ The app updates Fedora's installed RPM packages through PackageKit. Use Discover
 From a terminal, install the x86-64 RPM, then launch **System Updates** from Bigscreen.
 
 ```sh
-sudo dnf install https://github.com/vvilla-01/plasma-bigscreen-updater/releases/download/v1.0.0/plasma-bigscreen-updater-1.0.0-1.fc45.x86_64.rpm
+sudo dnf install https://github.com/vvilla-01/plasma-bigscreen-updater/releases/download/v1.0.1/plasma-bigscreen-updater-1.0.1-1.fc45.x86_64.rpm
 ```
 
 ## Build from source
@@ -35,4 +35,4 @@ The install places the executable in `~/.local/bin` and the launcher entry in `~
 
 This is an independent project. The upstream [Plasma Bigscreen](https://plasma-bigscreen.org/) and [PackageKit offline update documentation](https://github.com/PackageKit/PackageKit/blob/main/docs/offline-updates.txt) describe the components it uses.
 
-Released under the [GNU General Public License, version 3 or later](LICENSE).
+The source code is dedicated to the public domain under [The Unlicense](LICENSE).

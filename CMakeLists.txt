@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.22)
-project(plasma-bigscreen-updater VERSION 1.0.0 LANGUAGES CXX)
+project(plasma-bigscreen-updater VERSION 1.0.1 LANGUAGES CXX)
 
 include(GNUInstallDirs)
 find_package(Qt6 6.6 REQUIRED COMPONENTS DBus Quick QuickControls2 Widgets)

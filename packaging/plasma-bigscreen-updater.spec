@@ -1,9 +1,9 @@
 Name:           plasma-bigscreen-updater
-Version:        1.0.0
+Version:        1.0.1
 Release:        1%{?dist}
 Summary:        Remote-friendly system updates for Plasma Bigscreen
 
-License:        GPL-3.0-or-later
+License:        Unlicense
 URL:            https://github.com/vvilla-01/plasma-bigscreen-updater
 Source0:        %{url}/archive/v%{version}/%{name}-%{version}.tar.gz
 
@@ -48,5 +48,8 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/io.github.vvilla_01.P
 %{_datadir}/applications/io.github.vvilla_01.PlasmaBigscreenUpdater.desktop
 
 %changelog
+* Fri Dec 11 2026 plasma-bigscreen-updater - 1.0.1-1
+- Dedicate the project to the public domain under The Unlicense
+
 * Fri Dec 11 2026 plasma-bigscreen-updater - 1.0.0-1
 - Initial release
